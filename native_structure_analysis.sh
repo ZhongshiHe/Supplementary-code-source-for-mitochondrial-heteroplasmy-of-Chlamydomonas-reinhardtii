@@ -1,5 +1,4 @@
 #Native structure of the Chlamydomonas reinhardtii CC-5325 mitogenome on single long reads
-#Tools: minimap2, samtools, blastn (BLAST+), python3 with parasail and openpyxl
 #Put the Python scripts, the two assemblies (config1.fasta, config2.fasta) and the reads in one folder and run the commands there, step by step
 mkdir -p reads 00.ref_check 01.projection 02.results 03.validation 04.followup
 cp config1.fasta 00.ref_check/c1.fa
