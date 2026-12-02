@@ -8,8 +8,7 @@ like head-to-tail units. Its reads would then pile up at X, as config1 reads pil
 This counts every read start and read end (in c2 coordinates, both strands together) and lists the busiest bases,
 inside and outside the native-end region c2 1-150.
 
-Read ends are taken from the projection (first segment entry, last segment exit). Ends a few bp past c2 15029 are
-reported as c2 15029 here, because such short overhangs are not projected; README 8.3/8.6 check those on the raw read.
+Read ends are taken from the projection (first segment entry, last segment exit).
 
 usage: read_end_pileup.py <03.native_structure dir> <out_dir>
 output: read_end_pileup.tsv (platform, region, rank, c2_position, n_read_ends)
