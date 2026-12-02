@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-build_supplementary_xlsx.py -- Dataset S1 as plain tables: README, S1 read accounting, S2 read classes and
+build_supplementary_xlsx.py -- Dataset S1 as plain tables: abbreviation, S1 read accounting, S2 read classes and
 organizations, S3 every read (sorted by class), S4 complete molecules, S5 circle test reads.
 
 usage: build_supplementary_xlsx.py <03.native_structure dir> <out.xlsx>
@@ -117,7 +117,7 @@ for p in csv.DictReader(open(f'{base}/04.followup/circle_test_peak.tsv'), delimi
         EXP[p['platform']] = p['expected_from_flanks']
 
 # ---------------------------------------------------------------- README
-wb = Workbook(); ws = wb.active; ws.title = 'README'
+wb = Workbook(); ws = wb.active; ws.title = 'Abbreviation'
 n = lambda ev, p: f'{n4[(ev, p)]:,}'
 lines = [
     ['Dataset S1. Every mitochondrial read of Chlamydomonas reinhardtii CC-5325 (PacBio HiFi and Oxford Nanopore) and its structure'],
