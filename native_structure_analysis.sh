@@ -34,4 +34,4 @@ python3 native_end_walks.py 02.results/native_structure_per_read.tsv 01.projecti
 python3 join_sequence_check.py . reads/hifi_mito_reads.fastq reads/ont_mito_reads.fa 04.followup
 
 #07. Make the supplementary tables
-python3 build_supplementary_xlsx.py . Supplementary_Tables_native_structure.xlsx
+python3 build_supplementary_xlsx.py . Supplementary_Tables_native_structure.xlsx ##Optional step, the final table in supplementary file has been processed manually.
