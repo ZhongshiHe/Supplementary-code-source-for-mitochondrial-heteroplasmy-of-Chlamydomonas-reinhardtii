@@ -37,7 +37,7 @@ Put the whole-genome reads in `reads/` under these names:
 
 | dataset | reads | accession | file names in `reads/` |
 |---|---|---|---|
-| CC-5325 | PacBio HiFi | [to be added] | `CC-5325_HiFi.fastq.gz` |
+| CC-5325 | PacBio HiFi | SRR41325606 | `CC-5325_HiFi.fastq.gz` |
 | CC-4603 | Illumina, paired, 100 bases | SRR1797971 | `CC-4603_R1.fastq.gz`, `CC-4603_R2.fastq.gz` |
 | CC-4425 | Illumina, paired, 50 bases | SRR1797954 | `CC-4425_R1.fastq.gz`, `CC-4425_R2.fastq.gz` |
 | CC-4051 | Illumina, paired, 50 bases | SRR1797967 | `CC-4051_R1.fastq.gz`, `CC-4051_R2.fastq.gz` |
