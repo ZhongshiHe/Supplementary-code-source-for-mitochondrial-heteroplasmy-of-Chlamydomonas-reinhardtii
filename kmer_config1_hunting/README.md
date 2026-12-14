@@ -1,6 +1,6 @@
 # K-mer census of mitochondrial genome structures in *Chlamydomonas reinhardtii*
 
-Code for the k-mer census in [manuscript reference to be added]. It counts, in the sequencing reads of ten datasets, exact k-mers across the junctions that tell the mitochondrial genome structures apart (configuration 1, configuration 2 and the structure of the reference genome NC_001638.1), and scales each count by k-mers that occur once per genome unit in every structure. The result is the number of copies of each junction per genome unit (Figure [n], panel B; Table S[n]).
+It counts, in the sequencing reads of ten datasets, exact k-mers across the junctions that tell the mitochondrial genome structures apart (configuration 1, configuration 2 and the structure of the reference genome NC_001638.1), and scales each count by k-mers that occur once per genome unit in every structure. The result is the number of copies of each junction per genome unit.
 
 `run_kmer_census.sh` is the guide: every command, in order, from whole-genome reads to the counts. The Python programs it runs are in `scripts/`.
 
@@ -72,7 +72,3 @@ In `results/`:
 * `census_sites.tsv`, `census_controls_sites.tsv`, `set_IX_sites.tsv`: the per-dataset site tables joined.
 * `kmer_counts.xlsx`: every k-mer count of every dataset in one matrix, with the k-mer sequence searched in each strain.
 * `copies_per_unit.tsv`: copies per unit of sets I-IX in each dataset.
-
-## Run time
-
-About 30 minutes for steps 2-8 on the mitochondrial reads with at most 8 threads; step 1 depends on the size of the whole-genome read files.
