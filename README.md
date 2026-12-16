@@ -1,4 +1,4 @@
-Two genomes in one mitochondrion: mitochondrial heteroplasmy and mitogenome dynamics in *Chlamydomonas reinhardtii* 
+# Two genomes in one mitochondrion: mitochondrial heteroplasmy and mitogenome dynamics in *Chlamydomonas reinhardtii* 
 
 Zhongshi He 1, Tsvetan R. Bachvaroff 1, Sean D. Gallaher 3, Yantao Li 1,2 * 
 1.	Institute of Marine and Environmental Technology, University of Maryland Center for Environmental Science, Baltimore, MD 21202, USA 
