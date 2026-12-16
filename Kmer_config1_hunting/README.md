@@ -54,10 +54,6 @@ The reads of all six Illumina datasets were trimmed with fastp 1.3.3 (default se
 
 `datasets.tsv`: strain, read type and dataset name, in the column order of the output table.
 
-## Programs
-
-Versions used: fastp 1.3.3, minimap2 2.30, samtools 1.21, seqkit 2.10.0, Jellyfish 2.2.10, Python 3.10-3.13 (standard library only, except openpyxl 3.1.5 for `kmer_count_table.py`). The guide uses bash.
-
 ## Outputs
 
 Per dataset, in `work/<dataset>/`:
