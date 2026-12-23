@@ -60,10 +60,6 @@ The reads of all 12 Illumina datasets were trimmed with fastp 1.3.3 (default set
 
 `datasets.tsv`: strain, read type and dataset name, in the column order of the output table. Read types: `HiFi`; `PE50`, `PE100` and `PE150`, Illumina paired reads of 50 or 51, 100 or 101, and 151 bases; `PE50/100`, one run with both lengths.
 
-## Programs
-
-Versions used: fastp 1.3.3, minimap2 2.30, samtools 1.21, seqkit 2.10.0, Jellyfish 2.2.10, Python 3.10-3.13 (standard library only, except openpyxl 3.1.5 for `kmer_count_table.py`). The guide uses bash.
-
 ## Outputs
 
 Per dataset, in `work/<dataset>/`:
@@ -80,6 +76,3 @@ In `results/`:
 * `random_junction_kmer_counts.xlsx`: the same for the 24 random 31-mer junctions and the ten random 180-mer junctions (negative control).
 * `copies_per_unit.tsv`: copies per unit of sets I-IX in each dataset.
 
-## Run time
-
-About 30 minutes for steps 2-8 on the mitochondrial reads with at most 8 threads; step 1 depends on the size of the whole-genome read files.
