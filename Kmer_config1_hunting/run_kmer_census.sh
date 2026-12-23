@@ -1,8 +1,7 @@
 # K-mer census of mitochondrial genome structures in 16 Chlamydomonas reinhardtii strains (one dataset each).
 # Guide to every step, from whole-genome reads to the k-mer counts and the copies per unit of k-mer sets I-IX.
 # Run the commands from this folder, step by step or as a whole (bash run_kmer_census.sh). See README.md for the
-# inputs (reads/, reference/) and the programs needed (fastp, minimap2, samtools, seqkit, Python 3 with openpyxl, Jellyfish).
-# Thread numbers (-t) change the speed only, not the results.
+
 
 mkdir -p work/CC-5325_HiFi work/CC-5816_HiFi work/UL-1690_HiFi work/CC-400_HiFi work/CC-4533_Illumina work/CC-4603_Illumina work/CC-4425_Illumina work/CC-4051_Illumina work/CC-124_Illumina work/CC-125_Illumina work/CC-4532_Illumina work/CC-1690_Illumina work/CC-1952_Illumina work/CC-2342_Illumina work/CC-2343_Illumina work/CC-2936_Illumina results
 
